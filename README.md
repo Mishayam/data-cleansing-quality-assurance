@@ -15,5 +15,11 @@ The project illustrates how structured analysis and documented methods can suppo
 ## Limitations
 Change-log entries represent individual changes, not necessarily distinct records.
 
-## Project materials
-Supporting coursework and analysis files are being prepared for publication separately.
+## Project files
+
+- [Cleaned Dataset](Cleaned_Dataset.xlsx)
+- [Data Cleansing How To Guide](Data_Cleansing_How_To_Guide.pdf)
+- [Dirty Dataset](Dirty_Dataset.xlsx)
+- [METHODOLOGY](METHODOLOGY.md)
+
+Open the linked files to explore the supporting coursework and analysis. Download Office workbooks and presentations for their full functionality.
